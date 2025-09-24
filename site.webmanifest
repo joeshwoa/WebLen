@@ -1,0 +1,11 @@
+{
+  "name": "Weblen",
+  "short_name": "Weblen",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b1020",
+  "theme_color": "#3B5BFF",
+  "icons": [
+    { "src": "/assets/img/favicon.svg", "sizes": "64x64", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

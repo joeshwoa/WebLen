@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Weblen - Web Development Course</title>
+    <meta name="description" content="Interactive web development course (HTML, CSS, JavaScript) for everyone." />
+    <meta name="theme-color" content="#3B5BFF" />
+    <meta name="keywords" content="Weblen, web development course, learn HTML, learn CSS, learn JavaScript, interactive coding lessons" />
+    <link rel="canonical" href="https://weblen.vercel.app/" />
+    <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/assets/img/favicon.svg" />
+    <link rel="manifest" href="/site.webmanifest" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://weblen.vercel.app/" />
+    <meta property="og:title" content="Weblen • Web Development" />
+    <meta property="og:description" content="Interactive lessons, practice levels, and a live sandbox." />
+    <meta property="og:image" content="https://weblen.vercel.app/assets/img/logo-wordmark.svg" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Weblen • Web Development" />
+    <meta name="twitter:description" content="Interactive lessons, practice levels, and a live sandbox." />
+    <meta name="twitter:image" content="https://weblen.vercel.app/assets/img/logo-wordmark.svg" />
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "Weblen",
+      "url": "https://weblen.vercel.app/",
+      "description": "Interactive web development course (HTML, CSS, JavaScript)",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Cominde",
+        "url": "https://cominde.onrender.com",
+        "logo": "https://weblen.vercel.app/assets/img/cominde.png"
+      }
+    }
+    </script>
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  </head>
+  <body class="theme-dark">
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+          <a href="#home" aria-label="Home">
+            <img class="logo-img" src="assets/img/logo.svg" alt="WebLearn Logo" />
+          </a>
+          <span class="title" id="brand-title">WebLearn • Web Dev</span>
+        </div>
+        <button class="nav-toggle" id="nav-toggle" aria-label="Menu" aria-expanded="false">☰</button>
+        <nav class="nav">
+          <a href="#home" data-route="home" class="nav-link is-active" id="nav-home">Home</a>
+          <a href="#course" data-route="course" class="nav-link" id="nav-course">Course</a>
+          <a href="#practice" data-route="practice" class="nav-link" id="nav-practice">Practice</a>
+          <a href="#sandbox" data-route="sandbox" class="nav-link" id="nav-sandbox">Sandbox</a>
+          <span class="sep"></span>
+          <select id="lang" aria-label="Language">
+            <option value="en">EN</option>
+            <option value="ar">AR</option>
+            <option value="it">IT</option>
+          </select>
+          <button class="btn ghost" id="theme-toggle" aria-label="Toggle theme">🌙</button>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container" id="app"></main>
+
+    <footer class="site-footer">
+      <div class="container" style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+        <p style="margin:0">© <span id="year"></span> <span id="footer-text">Built for anyone starting their journey in HTML, CSS, and JavaScript.</span></p>
+        <a class="powered-by" href="https://cominde.onrender.com" target="_blank" rel="noopener noreferrer" title="Powered by Cominde">
+          <img src="assets/img/cominde.png" alt="Cominde" />
+          <span>Powered by Cominde</span>
+        </a>
+      </div>
+    </footer>
+
+    <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+    <script src="assets/js/i18n.js"></script>
+    <script src="assets/js/lessons.js"></script>
+    <script src="assets/js/validator.js"></script>
+    <script src="assets/js/practice.js"></script>
+    <script src="assets/js/sandbox.js"></script>
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>
